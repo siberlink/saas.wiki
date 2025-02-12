@@ -133,10 +133,13 @@ Enhance customer service with **instant AI-driven responses**.
 - Integrate with Google ARCore & Apple ARKit for live virtual try-on.
 - AI overlays clothes on a real-time camera feed (like Snapchat filters but for clothes).
 
+
 ---
 
-## 🚀 Ready to Power Up Your Store?
-With **Siberlink**, you can automate, optimize, and scale your eCommerce business effortlessly. 
+### 🔥 Get Started Now!  
+👉 **[[Contribute to the Project](https://github.com/siberlink/saas/tree/master)]** – Join the open-source community & help shape the future.  
+👉 **[[Join the Discussion](https://github.com/siberlink/saas/discussions)]** – Connect with other users, share ideas, and get support.  
+👉 **[[Join our Discord](https://discord.gg/KpktfvaB)]** – Start using [Your Project Name] today.
 
 ---
 
