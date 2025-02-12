@@ -19,9 +19,9 @@ Siberlink is an **open-source AI-driven platform** designed to supercharge eComm
 ✅ **Developers** – Contribute & extend the power of AI in eCommerce!  
 
 ### 🔥 Get Started Now!  
-👉 **[[Contribute to the Project](https://chatgpt.com/c/67acd3a5-a08c-8011-8db6-e22dc70aa966#)](#)** – Join the open-source community & help shape the future.  
-👉 **[[Join the Discussion](https://github.com/siberlink/saas/discussions#)](#)** – Connect with other users, share ideas, and get support.  
-👉 **[[Join our Discord](https://discord.gg/KpktfvaB#)](#)** – Start using [Your Project Name] today.
+👉 **[[Contribute to the Project](https://github.com/siberlink/saas/tree/master)]** – Join the open-source community & help shape the future.  
+👉 **[[Join the Discussion](https://github.com/siberlink/saas/discussions)]** – Connect with other users, share ideas, and get support.  
+👉 **[[Join our Discord](https://discord.gg/KpktfvaB)]** – Start using [Your Project Name] today.
 
 ---
 
