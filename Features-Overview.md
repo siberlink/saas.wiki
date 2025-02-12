@@ -136,11 +136,11 @@ Enhance customer service with **instant AI-driven responses**.
 ---
 
 ## 🚀 Ready to Power Up Your Store?
-With **[Siberlink]**, you can automate, optimize, and scale your eCommerce business effortlessly. 
+With **Siberlink**, you can automate, optimize, and scale your eCommerce business effortlessly. 
 
 ---
 
-💡 **[Your Project Name] is 100% open-source.** Join us in transforming the future of eCommerce with AI! 🚀
+💡 **Siberlink is 100% open-source.** Join us in transforming the future of eCommerce with AI! 🚀
 
 
 
