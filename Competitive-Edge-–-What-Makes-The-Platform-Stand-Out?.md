@@ -48,7 +48,7 @@ href="file:///C:/Users/emil/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
-   <m:brkBinSub m:val="&#45;-"/>
+   <m:brkBinSub m:val="--"/>
    <m:smallFrac m:val="off"/>
    <m:dispDef/>
    <m:lMargin m:val="0"/>
@@ -752,7 +752,7 @@ div.WordSection1
 <!--StartFragment-->
 
 <p class=MsoNormal align=center style='text-align:center'><b><span lang=en-NL
-style='font-size:26.0pt;line-height:107%'>Competitive Edge – What Makes Your
+style='font-size:26.0pt;line-height:107%'>Competitive Edge – What Makes The
 Platform Stand Out?</span><span lang=en-NL><o:p></o:p></span></b></p>
 
 
@@ -771,7 +771,7 @@ Gamified Shopping & Group Buying | ✅ Live   shopping & Spin-the-Wheel AI deals
 
 
 <p class=MsoNormal><b><span lang=en-NL style='font-family:"Segoe UI Emoji",sans-serif;
-mso-bidi-font-family:"Segoe UI Emoji"'>&#128161;</span><span lang=en-NL>
+mso-bidi-font-family:"Segoe UI Emoji"'>💡</span><span lang=en-NL>
 Conclusion:<o:p></o:p></span></b></p>
 
 <b><span lang=en-NL style='font-size:11.0pt;line-height:107%;font-family:"Aptos",sans-serif;
