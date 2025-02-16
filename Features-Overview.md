@@ -1,7 +1,7 @@
 # AI-Powered Ecommerce Automation SaaS | Features Overview
 
 ## 🚀 AI-Powered eCommerce Assistance
-Welcome to [Siberlink**, your all-in-one **AI-driven eCommerce assistant** designed to streamline, optimize, and automate your online store operations. Whether you’re a **dropshipper, store owner, or marketer**, our platform helps you harness the power of AI to drive better results with less effort.
+Welcome to **Siberlink**, the all-in-one **AI-driven eCommerce assistant** designed to streamline, optimize, and automate Ecommerce stores operations. Whether you’re a **dropshipper, store owner, or marketer**, our platform helps you harness the power of AI to drive better results with less effort.
 
 ## 🌟 Key Features
 
